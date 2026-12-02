@@ -695,7 +695,7 @@ body.a11y-noanim .announce-overlay,body.a11y-noanim .announce-modal{transition-d
   .hero-pills{grid-template-columns:1fr;}
 }
 
-/* ===== מבצע נובמבר (מופעל ע"י body.sale-on, ראה SITE_CONFIG.sale) ===== */
+/* ===== מבצע סוף שנה (מופעל ע"י body.sale-on, ראה SITE_CONFIG.sale) ===== */
 .price-sale,.sale-badge,.sale-banner{display:none;}
 body.sale-on .price-regular{display:none;}
 body.sale-on .price-sale{display:inline;}
