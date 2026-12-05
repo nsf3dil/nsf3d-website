@@ -1,0 +1,270 @@
+{
+ "_readme": "קטלוג החנות. מוסיפים מוצר = מוסיפים אובייקט עם active:true. מסירים = active:false או מחיקה. קטגוריה בלי מוצרים פעילים לא מוצגת. אחרי שינוי מריצים: node scripts/build-store.js",
+ "categories": [
+  {
+   "id": "figurines",
+   "name": "דמויות ופסלונים",
+   "tag": "בהתאמה אישית",
+   "blurb": "פסלון צבעוני לפי תמונה, מתנה שלא נשכחת",
+   "order": 1
+  },
+  {
+   "id": "thermos",
+   "name": "בקבוקים תרמיים",
+   "tag": "חריטה אישית",
+   "blurb": "בקבוק נירוסטה עם שם או לוגו חרוטים בלייזר",
+   "order": 2
+  },
+  {
+   "id": "cards",
+   "name": "כרטיסי ביקור ממתכת",
+   "tag": "חריטה בלייזר",
+   "blurb": "כרטיס ביקור שנשאר בזיכרון",
+   "order": 3
+  },
+  {
+   "id": "keychains",
+   "name": "מחזיקי מפתחות",
+   "tag": "טבעת ושרשרת",
+   "blurb": "טבעת מתכת ושרשרת למחזיק מפתחות",
+   "order": 4
+  },
+  {
+   "id": "inserts",
+   "name": "אינסרטי חום",
+   "tag": "לפי מידה",
+   "blurb": "אינסרטים להברגה בהתאמה לגודל שתבחרו",
+   "order": 5
+  }
+ ],
+ "products": [
+  {
+   "id": "figurines-custom",
+   "active": true,
+   "category": "figurines",
+   "slug": "custom-figurines",
+   "type": "custom",
+   "name": "דמות / פסלון בהתאמה אישית",
+   "seoTitle": "פסלון בהתאמה אישית לפי תמונה | פסלוני דמויות 3D בבאר שבע",
+   "short": "פסלון תלת מימד בצבע, לפי תמונה שתשלחו. מושלם למתנה, לזיכרון או לחגיגה.",
+   "description": [
+    "המתנה האישית שלא נשכחת לעולם - מושלמת להנצחת אהובינו, חתונה, שחרור, בר/בת מצווה, יום הולדת, יום נישואים, פרישה לגמלאות, מזכרת לחיילים ועוד. דמות מותאמת אישית - ישירות מהלב.",
+    "שולחים תמונה, מקבלים הדמיה ללא תשלום, ורק אחרי שאישרתם אותה ממשיכים לתשלום והדפסה."
+   ],
+   "includes": [
+    "פסלון צבעוני כלול בכל הזמנה",
+    "מעמד פרימיום מעוצב אישית (בשווי 150 ₪) ללא תוספת תשלום",
+    "מסגרת עם תמונה מודפסת וכיתוב הקדשה אישי חרוט בלייזר"
+   ],
+   "variantLabel": "גובה הפסלון",
+   "variants": [
+    {
+     "id": "20",
+     "label": "20 ס\"מ",
+     "note": "הבחירה הפופולרית",
+     "priceRegular": 999,
+     "priceSale": 599
+    },
+    {
+     "id": "30",
+     "label": "כ-30 ס\"מ",
+     "note": "גדול ומרשים",
+     "priceRegular": 1299,
+     "priceSale": 799
+    }
+   ],
+   "priceFrom": true,
+   "addons": [
+    {
+     "id": "extra-char",
+     "label": "דמות נוספת או חיית מחמד",
+     "byVariant": {
+      "20": {
+       "priceRegular": 399,
+       "priceSale": 199
+      },
+      "30": {
+       "priceRegular": 449,
+       "priceSale": 249
+      }
+     }
+    }
+   ],
+   "addonsNote": "תוספות מיוחדות בתמחור נפרד: הגדלה מעל 30 ס\"מ, כסא, כלי נגינה, כלי רכב, לוגו, ציורים ועוד.",
+   "leadTime": "עד 7 ימי עסקים",
+   "disclaimer": "זו הדמיית AI משוערת, להמחשה בלבד. בחלק מהמקרים הפסלונים מהווים פרשנות אומנותית ולא העתק מדויק של האדם, ורמת הדמיון אינה 100%. ייתכנו הבדלים בתווי הפנים, בצבעים, בפרופורציות ובפרטים. אפשר להתרשם מאיכות העבודות ומרמת הדמיון לפי תמונות אמיתיות בגלריית הפרויקטים.",
+   "image": "/images/products/figurine.svg",
+   "stock": null
+  },
+  {
+   "id": "thermos-engraved",
+   "active": true,
+   "category": "thermos",
+   "slug": "engraved-thermos-bottle",
+   "type": "ready",
+   "tentativePrice": true,
+   "name": "בקבוק תרמי נירוסטה עם חריטה אישית",
+   "seoTitle": "בקבוק תרמי עם חריטה אישית בלייזר | מתנה אישית",
+   "short": "בקבוק נירוסטה עם שם, הקדשה או לוגו חרוטים בלייזר. מתנה אישית שנשארת.",
+   "description": [
+    "בקבוק תרמי מנירוסטה ששומר על חם וקר לאורך שעות, עם חריטת לייזר עמידה לפי הכיתוב או העיצוב שתבחרו.",
+    "מתאים למתנה לעובדים, ללקוחות, לאירועים ולחגים."
+   ],
+   "includes": [],
+   "variantLabel": "נפח",
+   "variants": [
+    {
+     "id": "500",
+     "label": "500 מ\"ל",
+     "priceRegular": 89
+    },
+    {
+     "id": "750",
+     "label": "750 מ\"ל",
+     "priceRegular": 109
+    }
+   ],
+   "colorLabel": "צבע",
+   "colors": [
+    {
+     "id": "black",
+     "label": "שחור",
+     "hex": "#1a1a1a"
+    },
+    {
+     "id": "white",
+     "label": "לבן",
+     "hex": "#f4f4f4"
+    },
+    {
+     "id": "navy",
+     "label": "כחול",
+     "hex": "#1a3a5c"
+    },
+    {
+     "id": "silver",
+     "label": "נירוסטה",
+     "hex": "#b8bfc6"
+    }
+   ],
+   "engraving": {
+    "label": "כיתוב לחריטה",
+    "placeholder": "שם, הקדשה או משפט (עד 40 תווים)",
+    "max": 40,
+    "fileNote": "לוגו או עיצוב? שלחו בוואטסאפ אחרי ההזמנה."
+   },
+   "leadTime": "עד 2 ימי עסקים",
+   "image": "/images/products/thermos.svg",
+   "stock": null
+  },
+  {
+   "id": "metal-cards",
+   "active": true,
+   "category": "cards",
+   "slug": "metal-business-cards",
+   "type": "ready",
+   "tentativePrice": true,
+   "name": "כרטיסי ביקור ממתכת",
+   "seoTitle": "כרטיסי ביקור ממתכת עם חריטת לייזר | באר שבע",
+   "short": "כרטיסי ביקור מתכת עם חריטה מדויקת של הלוגו והפרטים שלכם.",
+   "description": [
+    "כרטיס ביקור שמרגישים ביד ונשאר בזיכרון. חריטת לייזר חדה ועמידה של הלוגו, השם ופרטי הקשר.",
+    "אחרי ההזמנה נשלח לכם הדמיית עיצוב לאישור."
+   ],
+   "includes": [],
+   "variantLabel": "כמות בחבילה",
+   "variants": [
+    {
+     "id": "20",
+     "label": "20 כרטיסים",
+     "priceRegular": 299
+    },
+    {
+     "id": "50",
+     "label": "50 כרטיסים",
+     "priceRegular": 599
+    },
+    {
+     "id": "100",
+     "label": "100 כרטיסים",
+     "priceRegular": 999
+    }
+   ],
+   "engraving": {
+    "label": "פרטים לכרטיס",
+    "placeholder": "שם, תפקיד, טלפון, אימייל...",
+    "max": 200,
+    "multiline": true,
+    "fileNote": "לוגו? שלחו בוואטסאפ אחרי ההזמנה."
+   },
+   "noQty": true,
+   "leadTime": "עד 5 ימי עסקים",
+   "image": "/images/products/cards.svg",
+   "stock": null
+  },
+  {
+   "id": "keychain-engraved",
+   "active": true,
+   "category": "keychains",
+   "slug": "engraved-keychain",
+   "type": "ready",
+   "tentativePrice": true,
+   "name": "מחזיק מפתחות - טבעת מתכת ושרשרת",
+   "seoTitle": "מחזיק מפתחות טבעת מתכת ושרשרת",
+   "short": "טבעת מתכת ושרשרת למחזיק מפתחות, איכותיות ועמידות.",
+   "description": [
+    "טבעת מתכת ושרשרת למחזיק מפתחות, איכותיות ועמידות.",
+    "בהזמנת כמות גדולה מוזמנים לפנות אלינו להצעת מחיר."
+   ],
+   "includes": [],
+   "variantLabel": "דגם",
+   "variants": [
+    {
+     "id": "standard",
+     "label": "טבעת ושרשרת",
+     "priceRegular": 29
+    }
+   ],
+   "leadTime": "עד 2 ימי עסקים",
+   "image": "/images/products/keychain.svg",
+   "stock": null
+  },
+  {
+   "id": "heat-inserts",
+   "active": true,
+   "category": "inserts",
+   "slug": "heat-set-inserts",
+   "type": "ready",
+   "tentativePrice": true,
+   "name": "אינסרטי חום להברגה, בהתאמה לגודל",
+   "seoTitle": "אינסרטי חום (Heat-set inserts) להדפסות 3D | לפי מידה",
+   "short": "אינסרטים מנחושת להברגה חזקה בחלקים מודפסים, בגודל שתבחרו.",
+   "description": [
+    "אינסרטי חום (Heat-set inserts) לחיבור הברגות חזקות ועמידות בחלקים מודפסים בתלת מימד.",
+    "לא בטוחים איזה גודל מתאים? כתבו לנו בוואטסאפ ונעזור."
+   ],
+   "includes": [],
+   "variantLabel": "מידה",
+   "variants": [
+    {
+     "id": "m3",
+     "label": "M3 (חבילה של 20)",
+     "priceRegular": 39
+    },
+    {
+     "id": "m4",
+     "label": "M4 (חבילה של 20)",
+     "priceRegular": 45
+    },
+    {
+     "id": "m5",
+     "label": "M5 (חבילה של 20)",
+     "priceRegular": 55
+    }
+   ],
+   "leadTime": "עד 2 ימי עסקים",
+   "image": "/images/products/inserts.svg",
+   "stock": 50
+  }
+ ]
+}

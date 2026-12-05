@@ -171,14 +171,14 @@ const SITE_CONFIG = {
   sections: {
     projects: { enabled: true  },   // פרויקטים לדוגמה
     catalog:  { enabled: false },   // קטלוג צבעים - הוסר מהאתר לבקשת הלקוח (אוקטובר 2026)
-    shop:     { enabled: false },   // ✅ חנות ציוד מיובא (דיזות/פילמנט/מייבשים) - דלוק כשיהיה מלאי
+    shop:     { enabled: true  },   // 🛒 החנות (אריחים בדף הבית נבנים מ-data/products.json)
     products: { enabled: true  },   // "מה אפשר להדפיס" - שירות ההדפסה
     pricing:  { enabled: true  },
     order:    { enabled: true  },
     materials:{ enabled: true  },   // ✅ טבלת השוואת חומרי הדפסה - מידע קבוע, לא תלוי "מאמרים"
     resinMaterials:{ enabled: false }, // ✅ טבלת חומרי רזין - כבוי עד שתכיר את התחום ותאשר את התוכן
     articles: { enabled: false },   // ✅ מאמרים/כתבות - דלוק כשיהיה תוכן
-    reviews:  { enabled: false },   // ✅ כבוי כרגע - Placeholder, תדליק כשיהיו ביקורות אמיתיות
+    reviews:  { enabled: true  },   // ✅ ביקורות אמיתיות מגוגל (מועתקות ידנית)
     about:    { enabled: true  },
     faq:      { enabled: true  },
     social:   { enabled: true  },
@@ -596,10 +596,10 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
 
   const localNum = '0' + WA_NUMBER.slice(3).replace(/(\d{2})(\d{3})(\d{4})/, '$1-$2-$3');
-  document.getElementById('waDisplay').textContent = localNum;
-  document.getElementById('mailDisplay').textContent = EMAIL_ADDR;
-  document.getElementById('waCard').href = `https://wa.me/${WA_NUMBER}?text=${WA_MSG}`;
-  document.getElementById('mailCard').href = `mailto:${EMAIL_ADDR}?subject=${EMAIL_SUBJECT}&body=${EMAIL_BODY}`;
+  const _wd=document.getElementById('waDisplay'); if(_wd) _wd.textContent = localNum;
+  const _md=document.getElementById('mailDisplay'); if(_md) _md.textContent = EMAIL_ADDR;
+  const _wc=document.getElementById('waCard'); if(_wc) _wc.href = `https://wa.me/${WA_NUMBER}?text=${WA_MSG}`;
+  const _mc=document.getElementById('mailCard'); if(_mc) _mc.href = `mailto:${EMAIL_ADDR}?subject=${EMAIL_SUBJECT}&body=${EMAIL_BODY}`;
 
   const sg = document.getElementById('socialGrid');
   if(sg) sg.innerHTML = SOCIALS.map(v=>`
@@ -618,7 +618,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   }, { passive: true });
 
   if(SITE_CONFIG.sections.catalog.enabled) loadColors();
-  loadProjects();
+  if(document.getElementById('projectsGrid')) loadProjects();
   if(SITE_CONFIG.sections.materials.enabled)      renderMaterialsSection();
   if(SITE_CONFIG.sections.resinMaterials.enabled) renderResinSection();
   if(SITE_CONFIG.sections.shop.enabled)     renderShop();

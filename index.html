@@ -6,7 +6,7 @@
 <title>NSF 3D - הדפסות תלת מימד, סימון וחריטה בלייזר | באר שבע והדרום</title>
 <meta name="description" content="NSF 3D - הדפסות תלת מימד בהתאמה אישית. חומרים הנדסיים TPU, ASA, ניילון, רזין ועוד. סימון וחריטה בלייזר, פסלונים ודמויות בהתאמה אישית, מתנות מקוריות, שירות אישי ומשלוחים לכל הארץ.">
 <meta name="keywords" content="הדפסות תלת מימד, 3D printing, באר שבע, הדפסת 3D, PLA, PETG, שילוט תלת מימד, דמויות 3D, NSF 3D">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://nsf3d.co.il/">
 <!-- 🌐 hreflang - מגדיר לגוגל את קיום הגרסאות בשפות אחרות של אותו עמוד -->
 <link rel="alternate" hreflang="he" href="https://nsf3d.co.il/">
@@ -78,6 +78,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="store.css">
 <!-- (סקריפט EmailJS הוסר - השליחה עוברת כעת דרך Worker בצד שרת, ה-JS בדפדפן לא צריך את הספרייה) -->
 <!-- 🛡️ Cloudflare Turnstile - הגנת בוט לטופס יצירת הקשר -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
@@ -110,13 +111,37 @@ fbq('track', 'PageView');
     <span class="nav-logo-text">NSF <span>3D</span></span>
   </a>
   <ul class="nav-links" id="navLinks">
+    <li class="dd"><a href="/shop/" class="dd-t" aria-haspopup="true">חנות</a>
+      <ul class="ddm">
+        <!--STORE-NAV:START-->
+        <li><a href="/shop/custom-figurines/">דמויות ופסלונים</a></li>
+        <li><a href="/shop/engraved-thermos-bottle/">בקבוקים תרמיים</a></li>
+        <li><a href="/shop/metal-business-cards/">כרטיסי ביקור ממתכת</a></li>
+        <li><a href="/shop/engraved-keychain/">מחזיקי מפתחות</a></li>
+        <li><a href="/shop/heat-set-inserts/">אינסרטי חום</a></li>
+        <!--STORE-NAV:END-->
+        <li><a href="/shop/">לכל המוצרים</a></li>
+      </ul>
+    </li>
+    <li class="dd"><a href="#products" class="dd-t" data-section="products" aria-haspopup="true">שירותים</a>
+      <ul class="ddm">
+        <li><a href="#products" data-section="products">הדפסות תלת מימד</a></li>
+        <li><a href="#pricing" data-section="pricing">חריטה וסימון בלייזר</a></li>
+        <li><a href="/uv-printing/">הדפסות UV על מוצרים</a></li>
+        <li><a href="#materials" data-section="materials">חומרי הדפסה</a></li>
+        <li><a href="#pricing" data-section="pricing">מחירון</a></li>
+      </ul>
+    </li>
+    <li class="dd"><a href="#order" class="dd-t" data-section="order" aria-haspopup="true">איך מזמינים</a>
+      <ul class="ddm">
+        <li><a href="/shop/">מוצר מוכן לעגלה</a></li>
+        <li><a href="/shop/custom-figurines/">הדמיה לפסלון</a></li>
+        <li><a href="#order" data-section="order">הזמנה והצעת מחיר</a></li>
+        <li><a href="#faq" data-section="faq">משלוחים ותשלום</a></li>
+      </ul>
+    </li>
     <li><a href="#projects" data-section="projects">פרויקטים</a></li>
-    <li><a href="#pricing"  data-section="pricing">מחירון</a></li>
-    <li><a href="#order"    data-section="order">הזמנה</a></li>
-    <li><a href="#materials" data-section="materials">חומרי הדפסה</a></li>
-    <li><a href="#shop"     data-section="shop">חנות</a></li>
-    <li><a href="#products" data-section="products">שירות ההדפסה</a></li>
-    <li><a href="#articles" data-section="articles">מאמרים</a></li>
+    <li><a href="#reviews"  data-section="reviews">המלצות</a></li>
     <li><a href="#about"    data-section="about">אודות</a></li>
     <li><a href="#faq"      data-section="faq">שאלות ותשובות</a></li>
     <li><a href="#contact"  data-section="contact" class="nav-cta">צור קשר</a></li>
@@ -144,6 +169,7 @@ fbq('track', 'PageView');
         <a href="/ru/" role="menuitem" class="lang-option"><span aria-hidden="true"><svg class="flag-img" viewBox="0 0 36 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="36" height="8" y="0" fill="#fff"/><rect width="36" height="8" y="8" fill="#0039A6"/><rect width="36" height="8" y="16" fill="#D52B1E"/></svg></span> Русский</a>
       </div>
     </div>
+    <a class="nav-cart" href="/cart/" aria-label="עגלת קניות" title="עגלה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 11.2a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 2-1.5L21.5 7H6"/></svg><span class="nav-cart-count" aria-live="polite"></span></a>
     <button class="dark-toggle" id="darkBtn" onclick="toggleDark()" aria-label="החלף מצב כהה/בהיר">
       <span id="darkIcon">🌙</span><span id="darkLabel">מצב כהה</span>
     </button>
@@ -172,7 +198,10 @@ fbq('track', 'PageView');
   <a href="#pricing" onclick="closeMenu()" data-section="pricing">מחירון</a>
   <a href="#order" onclick="closeMenu()" data-section="order">הזמנה</a>
   <a href="#materials" onclick="closeMenu()" data-section="materials">חומרי הדפסה</a>
-  <a href="#shop" onclick="closeMenu()" data-section="shop">חנות</a>
+  <a href="/shop/" onclick="closeMenu()">חנות</a>
+  <a href="/cart/" onclick="closeMenu()">עגלה</a>
+  <a href="/uv-printing/" onclick="closeMenu()">הדפסות UV</a>
+  <a href="#reviews" onclick="closeMenu()" data-section="reviews">המלצות</a>
   <a href="#products" onclick="closeMenu()" data-section="products">שירות ההדפסה</a>
   <a href="#articles" onclick="closeMenu()" data-section="articles">מאמרים</a>
   <a href="#about" onclick="closeMenu()" data-section="about">אודות</a>
@@ -242,6 +271,64 @@ fbq('track', 'PageView');
   </div>
 </div>
 </section>
+
+<!-- ══ STORE TILES - נוצר אוטומטית ע"י scripts/build-store.js מתוך data/products.json. לא לערוך ידנית. -->
+<!--STORE-TILES:START-->
+<div class="sdiv"></div>
+<section id="shop" style="background:var(--bg)">
+<div class="sw">
+  <div class="sh" style="text-align:center;">
+    <h2 class="stitle">החנות</h2>
+    <h3 class="section-subhead">מוצרים אישיים, חריטה בלייזר והדפסות תלת מימד</h3>
+    <p class="ssub">בוחרים מוצר, מתאימים אישית, ואנחנו מכינים ומשלחים לכל הארץ</p>
+  </div>
+  <div class="st-tiles">
+    <a class="st-tile" href="/shop/custom-figurines/">
+      <div class="st-tile-media"><img class="st-img" src="/images/products/figurine.svg" alt="דמויות ופסלונים" loading="lazy" decoding="async"><span class="st-badge st-badge-custom">בהתאמה אישית</span></div>
+      <div class="st-tile-body">
+        <h3>דמויות ופסלונים</h3>
+        <p>פסלון צבעוני לפי תמונה, מתנה שלא נשכחת</p>
+        <div class="st-tile-price"><span class="price-regular p-now"><span class="p-from">החל מ-</span>999 ₪</span><span class="price-sale"><span class="p-from">החל מ-</span><s class="sale-old">999 ₪</s> <b class="sale-new">599 ₪</b></span></div>
+      </div>
+    </a>
+    <a class="st-tile" href="/shop/engraved-thermos-bottle/">
+      <div class="st-tile-media"><img class="st-img" src="/images/products/thermos.svg" alt="בקבוקים תרמיים" loading="lazy" decoding="async"><span class="st-badge st-badge-custom">חריטה אישית</span></div>
+      <div class="st-tile-body">
+        <h3>בקבוקים תרמיים</h3>
+        <p>בקבוק נירוסטה עם שם או לוגו חרוטים בלייזר</p>
+        <div class="st-tile-price"><span class="p-now"><span class="p-from">החל מ-</span>89 ₪</span></div>
+      </div>
+    </a>
+    <a class="st-tile" href="/shop/metal-business-cards/">
+      <div class="st-tile-media"><img class="st-img" src="/images/products/cards.svg" alt="כרטיסי ביקור ממתכת" loading="lazy" decoding="async"><span class="st-badge st-badge-custom">חריטה בלייזר</span></div>
+      <div class="st-tile-body">
+        <h3>כרטיסי ביקור ממתכת</h3>
+        <p>כרטיס ביקור שנשאר בזיכרון</p>
+        <div class="st-tile-price"><span class="p-now"><span class="p-from">החל מ-</span>299 ₪</span></div>
+      </div>
+    </a>
+    <a class="st-tile" href="/shop/engraved-keychain/">
+      <div class="st-tile-media"><img class="st-img" src="/images/products/keychain.svg" alt="מחזיקי מפתחות" loading="lazy" decoding="async"><span class="st-badge st-badge-custom">טבעת ושרשרת</span></div>
+      <div class="st-tile-body">
+        <h3>מחזיקי מפתחות</h3>
+        <p>טבעת מתכת ושרשרת למחזיק מפתחות</p>
+        <div class="st-tile-price"><span class="p-now"><span class="p-from">החל מ-</span>29 ₪</span></div>
+      </div>
+    </a>
+    <a class="st-tile" href="/shop/heat-set-inserts/">
+      <div class="st-tile-media"><img class="st-img" src="/images/products/inserts.svg" alt="אינסרטי חום" loading="lazy" decoding="async"><span class="st-badge st-badge-custom">לפי מידה</span></div>
+      <div class="st-tile-body">
+        <h3>אינסרטי חום</h3>
+        <p>אינסרטים להברגה בהתאמה לגודל שתבחרו</p>
+        <div class="st-tile-price"><span class="p-now"><span class="p-from">החל מ-</span>39 ₪</span></div>
+      </div>
+    </a>
+  </div>
+  <p class="st-tiles-more"><a href="/shop/">לכל המוצרים בחנות ←</a></p>
+</div>
+</section>
+<!--STORE-TILES:END-->
+
 
 <!-- ══ PRICING ══ -->
 <div class="sdiv"></div>
@@ -423,25 +510,7 @@ fbq('track', 'PageView');
   <img id="lightboxImg" src="" alt="תצוגה מוגדלת">
 </div>
 
-<!-- ══ SHOP - ציוד מיובא (דיזות / פילמנט / מייבשים) ══ -->
-<!-- כבוי כרגע (SITE_CONFIG.sections.shop.enabled = false) עד שיהיה מלאי לייבוא -->
-<div class="sdiv"></div>
-<section id="shop" style="background:var(--bg)">
-<div class="sw">
-  <div class="sh">
-    <h2 class="stitle">חנות</h2>
-    <h3 class="section-subhead">ציוד והתקנים להדפסת 3D</h3>
-    <p class="ssub">מוצרים מוכנים שאנחנו מייבאים - לא בהתאמה אישית, לרכישה ישירה</p>
-  </div>
-  <div class="section-explainer shop">
-    <span class="section-explainer-icon">📦</span>
-    <span>
-      <strong>מה ההבדל מהשירות שלמעלה?</strong> כל מה שראיתם עד כה (פרויקטים, שירותי ההדפסה) הוא שירות הדפסה <strong>בהתאמה אישית</strong> - אנחנו מדפיסים בשבילכם לפי בקשה. החנות כאן היא ציוד <strong>מוכן ומיובא</strong> - דיזות, פילמנטים, מכשירי ייבוש ועוד - למי שמדפיס בעצמו ורוצה לקנות מקור אמין.
-    </span>
-  </div>
-  <div class="shop-grid" id="shopGrid" aria-live="polite" aria-label="מוצרי חנות"></div>
-</div>
-</section>
+
 
 <!-- ══ PRODUCTS - שירותי תכנון, עיצוב, מידול והדפסה ══ -->
 <div class="sdiv"></div>
@@ -518,65 +587,68 @@ fbq('track', 'PageView');
 </section>
 
 <!-- ══ REVIEWS ══ -->
-<!--
-  🚧 מוסתר בכוונה מה-HTML הגולמי (לא רק ב-JS) - עד שיהיו כאן ביקורות אמיתיות.
-  התוכן הבא הוא placeholder גנרי ("מבקר 1", "ביקורת 1") ולא ביקורות אמיתיות
-  של לקוחות. הצגתו כביקורות אמיתיות עלולה להטעות גולשים/קרולרים ולפגוע
-  באמינות ובעמידה בדרישות גילוי נאות. יש להסיר את עטיפת ההערה הזו כדי
-  להפעיל בחזרה, ורק אחרי החלפת התוכן בביקורות אמיתיות.
-
+<!-- ביקורות אמיתיות שהועתקו כלשונן מהדף של העסק בגוגל. אין להוסיף כאן סכמת Review/AggregateRating (גוגל מתעלמת מכוכבים בביקורות שהעסק מציג על עצמו). -->
 <div class="sdiv"></div>
 <section id="reviews" style="background:var(--bg)">
 <div class="sw">
   <div class="sh" style="text-align:center;">
-    <h2 class="stitle">לקוחות ממליצים</h2>
-    <h3 class="section-subhead">מה אומרים עלינו</h3>
-    <p class="ssub">לקוחות אמיתיים, חוויות אמיתיות</p>
+    <h2 class="stitle">מה אומרים עלינו</h2>
+    <p class="ssub">ביקורות אמיתיות של לקוחות, מתוך הדף שלנו בגוגל</p>
   </div>
   <div class="reviews-grid">
     <div class="review-card">
       <div class="review-top">
-        <img class="review-avatar" src="reviews/reviewer1.jpg" alt="מבקר 1" onerror="this.outerHTML='<div class=review-avatar-placeholder>😊</div>'">
-        <div>
-          <div class="review-author">מבקר 1.</div>
-          <div class="review-city">אשקלון</div>
-        </div>
+        <div class="review-avatar-placeholder" aria-hidden="true">Y</div>
+        <div><div class="review-author">Yaakov Mitelman</div><div class="review-city">ביקורת בגוגל</div></div>
       </div>
-      <div class="review-stars">★★★★★</div>
-      <div class="review-text">"ביקורת 1."</div>
-      <div class="review-product">🎁 דגם אקדח דקורטיבי - מתנת הוקרה</div>
-      <img class="review-product-img" src="reviews/product1.jpg" alt="אקדח צעצוע מודפס" style="cursor:zoom-in" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+      <div class="review-stars" role="img" aria-label="5 מתוך 5 כוכבים">★★★★★</div>
+      <div class="review-text" lang="he" dir="rtl">הזמנתי דרך וואטסאפ הכנת מודל תלת־ממדי על פי תמונה. חזרו אליי במהירות, ואחרי כמה שאלות הבהרה מקצועיות ותוך זמן קצר המודל היה מוכן, במחיר שהיה סביר מבחינתי. ביקשתי לבצע תיקון קטן במודל, והבקשה התקבלה וטופלה במהירות. אני מרוצה מאוד מהשירות. …</div>
+      <div class="review-product"><a href="https://maps.app.goo.gl/KX2aEmkf1zMHw64J8" target="_blank" rel="noopener noreferrer" style="color:inherit">לקריאת הביקורת המלאה בגוגל</a></div>
     </div>
     <div class="review-card">
       <div class="review-top">
-        <div class="review-avatar-placeholder">😊</div>
-        <div>
-          <div class="review-author">מבקר 2.</div>
-          <div class="review-city">באר שבע</div>
-        </div>
+        <div class="review-avatar-placeholder" aria-hidden="true">U</div>
+        <div><div class="review-author">Uzi Amrusi</div><div class="review-city">ביקורת בגוגל</div></div>
       </div>
-      <div class="review-stars">★★★★★</div>
-      <div class="review-text">"ביקורת 2."</div>
-      <div class="review-product">🪧 שלט מעוצב למשרד</div>
+      <div class="review-stars" role="img" aria-label="4 מתוך 5 כוכבים">★★★★☆</div>
+      <div class="review-text" lang="he" dir="rtl">סמואל שרטט עם ראש יצירתי שפועל מחוץ לקופסא,נעים הליכות ואיש מקצוע אמין שאפשר להתקדם איתו כאשר הוא יודע לספק את הבטחותיו</div>
+      
     </div>
     <div class="review-card">
       <div class="review-top">
-        <div class="review-avatar-placeholder">😊</div>
-        <div>
-          <div class="review-author">מבקר 3.</div>
-          <div class="review-city">באר שבע</div>
-        </div>
+        <div class="review-avatar-placeholder" aria-hidden="true">S</div>
+        <div><div class="review-author">Sima Gelardin</div><div class="review-city">ביקורת בגוגל</div></div>
       </div>
-      <div class="review-stars">★★★★★</div>
-      <div class="review-text">"ביקורת 3."</div>
-      <div class="review-product">🔧 מארז לחיישנים</div>
+      <div class="review-stars" role="img" aria-label="5 מתוך 5 כוכבים">★★★★★</div>
+      <div class="review-text" lang="he" dir="rtl">עבודות מקצועויות ושירות יוצא מן הכלל.</div>
+      
+    </div>
+    <div class="review-card">
+      <div class="review-top">
+        <div class="review-avatar-placeholder" aria-hidden="true">S</div>
+        <div><div class="review-author">Shiran Shapira</div><div class="review-city">ביקורת בגוגל</div></div>
+      </div>
+      <div class="review-stars" role="img" aria-label="5 מתוך 5 כוכבים">★★★★★</div>
+      <div class="review-text" lang="en" dir="ltr">Great experience turning my rough idea into a custom 3D model via WhatsApp! They responded quickly, asked the right professional questions to nail down the details, and delivered a great model fast. Highly recommended!</div>
+      
+    </div>
+    <div class="review-card">
+      <div class="review-top">
+        <div class="review-avatar-placeholder" aria-hidden="true">E</div>
+        <div><div class="review-author">Eitan Abraham</div><div class="review-city">ביקורת בגוגל</div></div>
+      </div>
+      <div class="review-stars" role="img" aria-label="5 מתוך 5 כוכבים">★★★★★</div>
+      <div class="review-text" lang="he" dir="rtl">מקצועיים ביותר, הדפסות באיכות גבוהה!</div>
+      
     </div>
   </div>
+  <div class="st-rev-actions">
+    <a class="primary" href="https://maps.app.goo.gl/KX2aEmkf1zMHw64J8" target="_blank" rel="noopener noreferrer">לכל הביקורות ב-Google</a>
+    <a href="https://maps.app.goo.gl/KX2aEmkf1zMHw64J8" target="_blank" rel="noopener noreferrer">כתבו לנו ביקורת</a>
+  </div>
+  <p class="st-rev-attr">הביקורות מוצגות כפי שפורסמו בגוגל על ידי הכותבים.</p>
 </div>
 </section>
--->
-
-
 
 <!-- ══ ABOUT ══ -->
 <div class="sdiv"></div>
@@ -930,5 +1002,6 @@ fbq('track', 'PageView');
 </div>
 
 <script src="app.js"></script>
+<script src="store.js"></script>
 </body>
 </html>
