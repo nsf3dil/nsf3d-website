@@ -1,6 +1,15 @@
 {
   "projects": [
     {
+      "name": "פסלון מרגש לאמא",
+      "category": "",
+      "description": "“תודה רבה יצא יפה”",
+      "waMsg": "",
+      "featured": true,
+      "order": 1,
+      "image": "/images/projects/43dab47e-1c92-80d7-a8c3-c01e65312de8.jpg"
+    },
+    {
       "name": "פסלון זוגי מרגש",
       "category": "",
       "description": "“יצא פצצה, תודה רבה על המתנה המושלמת”",
@@ -235,5 +244,5 @@
       "image": "/images/projects/439ab47e-1c92-8089-b751-d9675d8b247e.jpg"
     }
   ],
-  "_generatedAt": "2026-12-17T23:37:25.285Z"
+  "_generatedAt": "2026-12-21T15:38:38.557Z"
 }
