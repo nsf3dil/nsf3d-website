@@ -166,8 +166,8 @@ const T = I18N[LANG] || I18N.he;
 // │  וגם בפוטר). הסדר באתר נקבע לפי הסדר ב-HTML עצמו - לא כאן.   │
 // └──────────────────────────────────────────────────────────────┘
 const SITE_CONFIG = {
-  // מבצע סוף שנה - מדליקים/מכבים ידנית בלבד: enabled:true / false
-  sale: { enabled: false },
+  // מבצע (השם מתחלף מדי תקופה) - מדליקים/מכבים ידנית בלבד: enabled:true / false
+  sale: { enabled: true },
   sections: {
     projects: { enabled: true  },   // פרויקטים לדוגמה
     catalog:  { enabled: false },   // קטלוג צבעים - הוסר מהאתר לבקשת הלקוח (אוקטובר 2026)
