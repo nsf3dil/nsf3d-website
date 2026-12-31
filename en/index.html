@@ -59,14 +59,14 @@
     { "@type":"Question","name":"Can anyone place an order?","acceptedAnswer":{"@type":"Answer","text":"We serve everyone - private and business customers, institutions, offices, and startups - from a small one-off order to large, repeat orders."} },
     { "@type":"Question","name":"How much does 3D printing cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on size, material, and complexity. Prices generally start from ₪50 for small, simple prints when the customer sends us a file, and a custom figurine from ₪999. Either way, you'll get a detailed quote before we begin - no surprises."} },
     { "@type":"Question","name":"What's the maximum print size?","acceptedAnswer":{"@type":"Answer","text":"At this stage, our studio can print up to 32×32×32 cm in a single print. Need a larger project? We can print it in separate parts and assemble them."} },
-    { "@type":"Question","name":"How long does an order take?","acceptedAnswer":{"@type":"Answer","text":"Most orders are ready within 7 business days, depending on workload and project complexity."} },
+    { "@type":"Question","name":"How long does an order take?","acceptedAnswer":{"@type":"Answer","text":"Most orders are ready within 10 business days, depending on workload and project complexity."} },
     { "@type":"Question","name":"What materials do you print with?","acceptedAnswer":{"@type":"Answer","text":"We print with a wide range of quality plastics - PLA, PETG, TPU, ABS, ASA, PC, PA (nylon), and PP - choosing the material that best suits each project: PLA for decorative items and figurines, TPU for flexibility, PA and PC for engineering and industrial durability, ASA for UV-resistant outdoor use, and more."} },
     { "@type":"Question","name":"I don't have a ready file - can you still help?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. You can send a description, an image, or just a general idea, and we'll design the model from scratch."} },
     { "@type":"Question","name":"Can I get a multi-colored print?","acceptedAnswer":{"@type":"Answer","text":"Yes, our printers support multi-color printing directly from the printer. Another option is hand-painting with acrylic paints."} },
     { "@type":"Question","name":"Which is better - multi-color printing or hand painting?","acceptedAnswer":{"@type":"Answer","text":"Both methods cost the same. Multi-color printing is more consistent but slower. Hand painting can be faster in some cases and allows for an artistic finish. We'll recommend the best option based on your project and timeline."} },
     { "@type":"Question","name":"Do you also print in resin?","acceptedAnswer":{"@type":"Answer","text":"Yes, in addition to FDM we also print in resin (MSLA) - especially suited for small figurines and fine details that require high precision."} },
     { "@type":"Question","name":"Do you offer laser engraving?","acceptedAnswer":{"@type":"Answer","text":"Yes. In addition to 3D printing, we do laser engraving, marking and branding on wood, metals and jewelry, plastic, acrylic (Plexiglas), stone and ceramics, cork and leather - names, dedications, logos and personal designs. Send us your idea or design and we'll get back to you with a quote."} },
-    { "@type":"Question","name":"Do you ship nationwide?","acceptedAnswer":{"@type":"Answer","text":"Yes. Door-to-door courier delivery anywhere in the country takes up to 3 business days and costs ₪60, and orders over ₪999 ship free. Self pickup in Beer Sheva is always free."} },
+    { "@type":"Question","name":"Do you ship nationwide?","acceptedAnswer":{"@type":"Answer","text":"Yes. Standard door-to-door courier delivery anywhere in the country takes up to 5 business days and costs ₪60, or express delivery within 1-3 business days costs ₪80. Standard shipping is free on orders over ₪999. Self pickup in Beer Sheva is always free."} },
     { "@type":"Question","name":"How can I pay?","acceptedAnswer":{"@type":"Answer","text":"Payment in advance - Bit, PayBox, bank transfer, or cash on self pickup."} },
     { "@type":"Question","name":"What should I do if I have a problem or question?","acceptedAnswer":{"@type":"Answer","text":"During business hours you can get an immediate response via WhatsApp or phone. Outside those hours, leave a message and we'll get back to you as soon as possible."} },
     { "@type":"Question","name":"I changed my mind - can I cancel my order and get a refund?","acceptedAnswer":{"@type":"Answer","text":"As a business that manufactures custom-made products, once a product has been printed and delivered, the transaction cannot be canceled and no refund can be issued, in accordance with Israel's Consumer Protection Law."} }
@@ -283,7 +283,7 @@ fbq('track', 'PageView');
         </div>
       </div>
       <div class="figurine-per-note">* "From" prices are for one character per figurine.</div>
-      <div class="figurine-leadtime">⏱ Preparation time: <strong>up to 7 business days</strong></div>
+      <div class="figurine-leadtime">⏱ Preparation time: <strong>up to 10 business days</strong> (excluding shipping)</div>
       <div class="figurine-included">
         ✨ <strong>Included with every figurine order at no extra charge:</strong> a custom-designed premium stand <strong>(worth <span class="cur" data-ils="150">₪150</span>)</strong> alongside a frame with a printed photo and a personal laser-engraved dedication inscription, giving the figurine stability and the look of a luxury gallery piece.
       </div>
@@ -327,11 +327,15 @@ fbq('track', 'PageView');
     <div class="stag" style="margin-bottom:14px">Shipping & Pickup</div>
   </div>
   <div class="shipping-row">
-    <span class="shipping-label">🚚 Door-to-door courier (nationwide), within 3 business days</span>
+    <span class="shipping-label">🚚 Standard door-to-door courier (nationwide), within 5 business days</span>
     <span style="font-weight:800;color:var(--text);"><span class="cur" data-ils="60">₪60</span></span>
   </div>
+  <div class="shipping-row">
+    <span class="shipping-label">⚡ Express door-to-door courier, within 1-3 business days</span>
+    <span style="font-weight:800;color:var(--text);"><span class="cur" data-ils="80">₪80</span></span>
+  </div>
   <div class="shipping-row" style="background:var(--bg3);border-color:var(--border2);">
-    <span class="shipping-label">🎁 Free shipping on orders over <span class="cur" data-ils="999">₪999</span></span>
+    <span class="shipping-label">🎁 Free standard shipping on orders over <span class="cur" data-ils="999">₪999</span></span>
     <span class="shipping-free">Free ✓</span>
   </div>
   <div class="shipping-row" style="background:var(--bg3);border-color:var(--border2);">
@@ -375,7 +379,7 @@ fbq('track', 'PageView');
     <div class="step"><div class="step-num">01</div><div class="step-title">Get an idea together</div><div class="step-desc">Browse our <a href="#projects" style="color:var(--blue-mid);font-weight:700;text-decoration:underline;text-underline-offset:2px;">projects</a> and pick what suits you. Not sure? <a href="#contact" style="color:var(--blue-mid);font-weight:700;text-decoration:underline;text-underline-offset:2px;">We're happy to advise</a>.</div></div>
     <div class="step"><div class="step-num">02</div><div class="step-title">Send it to us</div><div class="step-desc">Know exactly what you want and/or have a ready file? <a href="#contact" style="color:var(--blue-mid);font-weight:700;text-decoration:underline;text-underline-offset:2px;">Send it to us</a>.</div></div>
     <div class="step"><div class="step-num">03</div><div class="step-title">Confirmation & price</div><div class="step-desc">We'll get back to you quickly with a transparent, detailed quote. We only start work after your approval and advance payment.</div></div>
-    <div class="step"><div class="step-num">04</div><div class="step-title">Printing & pickup</div><div class="step-desc">Most orders are ready within 7 business days. Shipping or self pickup.</div></div>
+    <div class="step"><div class="step-num">04</div><div class="step-title">Printing & pickup</div><div class="step-desc">Most orders are ready within 10 business days. Shipping or self pickup.</div></div>
   </div>
   <div class="order-cta">
     <a href="#contact" class="btn-green-order">
@@ -544,7 +548,7 @@ fbq('track', 'PageView');
       </div>
       <div class="about-features" style="margin-top:22px">
         <div class="fi"><div class="fi-icon">📍</div><div class="fi-text"><h4>Service area</h4><p>Beer Sheva, Southern Israel, and nationwide shipping · no walk-in service at this stage.</p></div></div>
-        <div class="fi"><div class="fi-icon">⚡</div><div class="fi-text"><h4>Fast turnaround</h4><p>Most orders are ready within 7 business days.</p></div></div>
+        <div class="fi"><div class="fi-icon">⚡</div><div class="fi-text"><h4>Fast turnaround</h4><p>Most orders are ready within 10 business days.</p></div></div>
         <div class="fi"><div class="fi-icon">🤝</div><div class="fi-text"><h4>Fast, personal & professional service</h4><p>An expert in the field, advising before the order and standing behind the result.</p></div></div>
       </div>
     </div>
@@ -596,7 +600,7 @@ fbq('track', 'PageView');
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="faq-q-left"><span class="faq-num">05</span>How long does an order take?</span><span class="faq-arrow">▼</span></div>
-      <div class="faq-a">Most orders are ready within 7 business days, depending on workload and project complexity.</div>
+      <div class="faq-a">Most orders are ready within 10 business days, depending on workload and project complexity.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="faq-q-left"><span class="faq-num">06</span>What materials do you print with?</span><span class="faq-arrow">▼</span></div>
@@ -624,7 +628,7 @@ fbq('track', 'PageView');
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="faq-q-left"><span class="faq-num">12</span>Do you ship nationwide?</span><span class="faq-arrow">▼</span></div>
-      <div class="faq-a">Yes. Door-to-door courier delivery anywhere in the country takes up to 3 business days and costs ₪60, and orders over ₪999 ship free. Self pickup in Beer Sheva - always free.</div>
+      <div class="faq-a">Yes. Standard door-to-door courier delivery anywhere in the country takes up to 5 business days and costs ₪60, or express delivery within 1-3 business days costs ₪80. Standard shipping is free on orders over ₪999. Self pickup in Beer Sheva - always free.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="faq-q-left"><span class="faq-num">13</span>How can I pay?</span><span class="faq-arrow">▼</span></div>

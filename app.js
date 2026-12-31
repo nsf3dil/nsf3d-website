@@ -1385,7 +1385,7 @@ const LEGAL_CONTENT_ALL = {
     terms:{
       title:'תקנון ותנאי שימוש - NSF 3D',
       body:`
-        <p style="font-size:12px;color:var(--text2);margin-bottom:16px">עדכון אחרון: יוני 2026 | גרסה 1.3</p>
+        <p style="font-size:12px;color:var(--text2);margin-bottom:16px">עדכון אחרון: ינואר 2027 | גרסה 1.4</p>
         <h3>1. כללי ותחולה</h3>
         <p>תקנון זה מסדיר את תנאי ההתקשרות בין <strong>NSF 3D</strong> לבין כל לקוח המבצע הזמנה. ביצוע הזמנה מהווה הסכמה מלאה לתנאי תקנון זה.</p>
         <h3>2. איך עובד תהליך ההזמנה</h3>
@@ -1403,7 +1403,7 @@ const LEGAL_CONTENT_ALL = {
         <h3>7. אמצעי תשלום</h3>
         <p>NSF 3D מקבל תשלום ב-<strong>Bit</strong>, <strong>PayBox</strong>, <strong>מזומן</strong> ו<strong>העברה בנקאית</strong>. העסק פועל כעוסק פטור.</p>
         <h3>8. זמני אספקה</h3>
-        <p>זמני האספקה (7 ימי עסקים, בהתאם לעומס ומורכבות הפרויקט) מדויקים, למעט מקרים חריגים.</p>
+        <p>זמני האספקה (10 ימי עסקים, בהתאם לעומס ומורכבות הפרויקט) מדויקים, למעט מקרים חריגים.</p>
         <h3>9. סמכות שיפוט</h3>
         <p>כל מחלוקת תדון בבתי המשפט המוסמכים במחוז הדרום.</p>
       `
@@ -1461,7 +1461,7 @@ const LEGAL_CONTENT_ALL = {
     terms:{
       title:'Terms of Service - NSF 3D',
       body:`
-        <p style="font-size:12px;color:var(--text2);margin-bottom:16px">Last updated: June 2026 | Version 1.3</p>
+        <p style="font-size:12px;color:var(--text2);margin-bottom:16px">Last updated: January 2027 | Version 1.4</p>
         <h3>1. General and scope</h3>
         <p>These Terms govern the relationship between <strong>NSF 3D</strong> and any customer placing an order. Placing an order constitutes full agreement to these Terms.</p>
         <h3>2. How the ordering process works</h3>
@@ -1479,7 +1479,7 @@ const LEGAL_CONTENT_ALL = {
         <h3>7. Payment methods</h3>
         <p>NSF 3D accepts payment via <strong>Bit</strong>, <strong>PayBox</strong>, <strong>cash</strong>, and <strong>bank transfer</strong>. The business operates as an Israeli exempt dealer (osek patur).</p>
         <h3>8. Delivery times</h3>
-        <p>Delivery times (7 business days, depending on workload and project complexity) are estimates, except in exceptional cases.</p>
+        <p>Delivery times (10 business days, depending on workload and project complexity) are estimates, except in exceptional cases.</p>
         <h3>9. Jurisdiction</h3>
         <p>Any dispute will be heard in the competent courts of Israel's Southern District.</p>
       `
@@ -1537,7 +1537,7 @@ const LEGAL_CONTENT_ALL = {
     terms:{
       title:'Условия использования - NSF 3D',
       body:`
-        <p style="font-size:12px;color:var(--text2);margin-bottom:16px">Последнее обновление: июнь 2026 | Версия 1.3</p>
+        <p style="font-size:12px;color:var(--text2);margin-bottom:16px">Последнее обновление: январь 2027 | Версия 1.4</p>
         <h3>1. Общие положения и сфера действия</h3>
         <p>Настоящие условия регулируют отношения между <strong>NSF 3D</strong> и любым клиентом, оформляющим заказ. Оформление заказа означает полное согласие с условиями настоящего документа.</p>
         <h3>2. Как проходит процесс заказа</h3>
@@ -1555,7 +1555,7 @@ const LEGAL_CONTENT_ALL = {
         <h3>7. Способы оплаты</h3>
         <p>NSF 3D принимает оплату через <strong>Bit</strong>, <strong>PayBox</strong>, <strong>наличными</strong> и <strong>банковским переводом</strong>. Бизнес работает в статусе «осек патур» (индивидуальный предприниматель, освобождённый от НДС).</p>
         <h3>8. Сроки изготовления</h3>
-        <p>Сроки изготовления (7 рабочих дней, в зависимости от загруженности и сложности проекта) являются ориентировочными, за исключением особых случаев.</p>
+        <p>Сроки изготовления (10 рабочих дней, в зависимости от загруженности и сложности проекта) являются ориентировочными, за исключением особых случаев.</p>
         <h3>9. Подсудность</h3>
         <p>Любой спор будет рассматриваться в компетентных судах Южного округа Израиля.</p>
       `
