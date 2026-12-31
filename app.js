@@ -167,7 +167,7 @@ const T = I18N[LANG] || I18N.he;
 // └──────────────────────────────────────────────────────────────┘
 const SITE_CONFIG = {
   // מבצע סוף שנה - מדליקים/מכבים ידנית בלבד: enabled:true / false
-  sale: { enabled: true },
+  sale: { enabled: false },
   sections: {
     projects: { enabled: true  },   // פרויקטים לדוגמה
     catalog:  { enabled: false },   // קטלוג צבעים - הוסר מהאתר לבקשת הלקוח (אוקטובר 2026)
